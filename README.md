@@ -1,0 +1,7 @@
+# Butterfly squishy
+
+A 3D foam squishy you can poke, pinch, stretch, hug and spin, on a phone or a computer.
+
+**Play it here: https://bennekhanevich-commits.github.io/butterfly-squishy-game/**
+
+This project holds only the finished game, in one file.
